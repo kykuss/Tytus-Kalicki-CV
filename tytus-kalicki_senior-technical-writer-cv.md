@@ -85,7 +85,7 @@ Visual Studio Code, HTML/CSS, JavaScript, Python, Git, C#
 Polish (native), English (C2), Swedish (B2), Italian (B2), Spanish (B1), German (B1)
 
 ### Additional
-Camtasia, Snagit, DaVinci Resolve, Reaper, Blender, 3D modeling, Adobe Substance Painter, Plasticity, draw.io, technical visualization, CAD, photogrammetry and gaussian splatting, 3D printing, GDScript, Unity, Unreal Engine
+Camtasia, Snagit, DaVinci Resolve, Reaper, Blender, 3D modeling, Adobe Substance Painter, Plasticity, draw.io, technical visualization, AutoCAD, Maya, photogrammetry and gaussian splatting, 3D printing, GDScript, Unity, Unreal Engine
 
 ## Education
 
