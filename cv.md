@@ -53,13 +53,13 @@ Senior Technical Writer/Knowledge Manager with over 10 years of experience creat
 ### Technical writer
 **Akamai**, Jul 2017 – Jan 2019
 
-- Created and maintained API documentation for Akamai web applications.
+- Created and maintained user-facing and API documentation for Akamai web applications.
 - Improved end-user experience by gathering and implementing customer feedback.
 
 ### Technical writer
 **Ericsson**, Apr 2015 – Jun 2017
 
-- Managed continuous deployment documentation and versioning.
+- Developed and maintained continuous deployment WCDMA documentation and versioning.
 - Conducted a three-day training session in Zagreb, Croatia, introducing a team of five writers to DITA.
 
 ### Translator/Linguistic QA
