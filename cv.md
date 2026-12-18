@@ -1,11 +1,9 @@
 # Tytus Kalicki
 
-*Senior Technical Writer / Knowledge Manager*
-
-Email: kalickitytus@gmail.com <br>
-LinkedIn: [linkedin.com/in/kalickit](https://www.linkedin.com/in/kalickit)<br>
-Phone: +48 790 307 320 <br>
-Kraków, Poland
+*Senior Technical Writer / Knowledge Manager* <br>
+[kalickitytus@gmail.com](mailto:kalickitytus@gmail.com) |
+LinkedIn: [linkedin.com/in/kalickit](https://www.linkedin.com/in/kalickit) |
+Phone: +48 790 307 320
 
 Senior Technical Writer/Knowledge Manager with over 10 years of experience creating developer and end-user documentation across industries like IT, MLOps, aviation, pharma, and hardware. Experienced in information architecture, docs-as-code, content strategy, developing knowledge bases, training materials and tutorials, and improving documentation SEO. Crearive and design-focused, skilled at simplifying complex technical concepts and prioritizing empathy, simplicity and consistency.
 
@@ -92,11 +90,3 @@ Camtasia, Snagit, DaVinci Resolve, Reaper, Blender, 3D modeling, Adobe Substance
 **Uniwersytet Jagielloński**, Kraków<br>
 Institute of Comparative Studies of Civilisations, Faculty of Philosophy<br>
 *Bachelor's degree*
-
-**Kolegium Europejskie**, Kraków <br>
-*IB programme*
-
-**Katedralskolan**, Linköping, Sweden <br>
-*IB programme*
-
-**Liceo Classico de Sanctis** Salerno, Italy
