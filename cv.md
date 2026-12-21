@@ -1,7 +1,7 @@
 # Tytus Kalicki
 
 *Senior Technical Writer and Knowledge Manager* <br><br>
-[kalickitytus@gmail.com](mailto:kalickitytus@gmail.com) /
+Contact: [kalickitytus@gmail.com](mailto:kalickitytus@gmail.com) /
 [LinkedIn](https://www.linkedin.com/in/kalickit) / [GitHub](https://github.com/kykuss/Tytus-Kalicki-CV)
 
 Senior Technical Writer/Knowledge Manager with over 11 years of experience creating developer and end-user documentation across industries like IT, MLOps, aviation, pharma, and hardware. Experienced in information architecture, docs-as-code, content strategy, developing knowledge bases, training materials and tutorials, and improving documentation SEO. Creative and design-focused, skilled at simplifying complex technical concepts and prioritizing empathy, simplicity, and consistency.
