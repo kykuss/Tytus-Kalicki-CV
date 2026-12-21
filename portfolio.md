@@ -5,10 +5,10 @@ These links point to live product documentation, which may change or be removed.
 
 ## SolarWinds
 
-- [Run SolarWinds Observability Agent in locally managed mode](https://documentation.solarwinds.com/en/success_center/observability/content/configure/agent-local-configuration.htm) / [PDF](./portoflio-contents/SolarWinds%20Observability%20_%20Configure%20Agent%20in%20locally%20managed%20mode.pdf)<br>
+- [Run SolarWinds Observability Agent in locally managed mode](https://documentation.solarwinds.com/en/success_center/observability/content/configure/agent-local-configuration.htm) / [PDF](./portoflio-contents/SolarWinds%20Observability%20_%20Run%20SolarWinds%20Observability%20Agent%20in%20locally%20managed%20mode.pdf)<br>
 Overview for admins managing agents without the SolarWinds Observability SaaS UI. I wrote it as the entry point to the deploy, configure and FAQ pages, collaborating with the engineers and SMEs from the early stages of development.
 
-- [Deploy Agent in locally managed mode](https://documentation.solarwinds.com/en/success_center/observability/content/configure/agent-local-config/agent-local-configuration-installation.htm) / [PDF](./portoflio-contents/SolarWinds%20Observability%20_%20Run%20SolarWinds%20Observability%20Agent%20in%20locally%20managed%20mode.pdf)<br>
+- [Deploy Agent in locally managed mode](https://documentation.solarwinds.com/en/success_center/observability/content/configure/agent-local-config/agent-local-configuration-installation.htm) / [PDF](./portoflio-contents/SolarWinds%20Observability%20_%20Deploy%20Agent%20in%20locally%20managed%20mode.pdf)<br>
 Installation steps for Linux, Windows and Docker.
 
 - [Configure Agent in locally managed mode](https://documentation.solarwinds.com/en/success_center/observability/content/configure/agent-local-config/agent-local-configuration-file.htm) / [PDF](./portoflio-contents/SolarWinds%20Observability%20_%20Configure%20Agent%20in%20locally%20managed%20mode.pdf)<br>
