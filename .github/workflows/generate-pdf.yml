@@ -63,6 +63,10 @@ jobs:
 
           await browser.close();
           EOF
+        
+      - name: Update README
+        run: 
+          cp cv.md README.md
 
       - name: Commit generated files
         run: |
