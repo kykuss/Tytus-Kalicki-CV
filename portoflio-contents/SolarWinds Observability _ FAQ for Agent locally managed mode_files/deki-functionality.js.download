@@ -1,0 +1,397 @@
+var IDEVLIBRARY = IDEVLIBRARY || (function(){
+    var _args = [];
+
+    return {
+        getSection : function(Args)
+        {  // This is the getSection or "Deki-in-a-section" function
+            var _args = Args;
+
+			// _args[0]=file to get; _args[1] = section to get (defined by heading text or by tag type & tag's ordinal number); _args[2]=id of DOM element to insert content into; _args[3] (optional)= how much/what content to grab (full, heading only, or content under heading)
+            var file_to_load=_args[0];
+			var tags_to_get="h2,h1"; // this is the default in case they don't define it in the arguments. do we want the default to be the tag hierarchy list?
+			var div_id; // an improvement could be also in the snippet? instead of having to define the variable at the snippet level, the snippet script creates the id (ex: getsection_1, getsection_2, etc)
+			var ordnum_tag_to_get = 1;
+			var amount_to_grab;
+			var tag_text_to_get;
+			var am_full=false; // True/False: get the heading and the content below the heading (as HTML)
+			var am_heading=false; // True/False: get the heading text only (unformatted text)
+			var am_content=false; // True/False: get content below the heading only (as HTML)
+			var tag_hierarchy=[];
+			tag_hierarchy=['h1','h2','h3','h4','h5','h6','h7','h8','h9'];
+
+            $.get(file_to_load, null, function(text)
+            {
+            var file_to_load_root="";
+            var section_to_get=_args[1];
+			if(section_to_get.indexOf("%%")>-1){ //if finding by tag type & ordinal number
+				section_to_get=section_to_get.replace(/%%/g,'');
+				section_to_get=section_to_get.replace(' ','');
+				tags_to_get=section_to_get.split('-')[0]; // should we be checking to make sure that these tag names are in the tag hierarchy? add to the hierarchy if they aren't maybe? also, not sure what happens when you send in tags that are uppercase or camel case?
+				if(section_to_get.split('-').length > 1) {
+					if(isNaN(section_to_get.split('-')[1])) { //sent the tag type AND text instead of ordinal number
+						tag_text_to_get=section_to_get.split('-')[1];
+					} else {
+						ordnum_tag_to_get=Number(section_to_get.split('-')[1]);
+						if(ordnum_tag_to_get < 1) { ordnum_tag_to_get = 1;}
+					}
+					
+				} 
+			} else { // if finding by text of tag (original setup used for port requiremens)
+				tag_text_to_get=section_to_get;
+			}
+			ordnum_tag_to_get = ordnum_tag_to_get - 1; // argument sent in based on normal speak of 1=1st, etc. Convert to index number of 0=1st
+			
+				
+            var div_id=_args[2];
+			if(div_id.startsWith("#")){
+				div_id=div_id.replace("#","");
+			}
+			var amount_to_grab;
+			if(_args.length>3) {
+				amount_to_grab=_args[3].toLowerCase();
+				if((amount_to_grab.indexOf('heading') > -1) || (amount_to_grab.indexOf('tag') > -1) || (amount_to_grab.indexOf('title') > -1)) {
+					am_heading=true;					
+				}
+				if((amount_to_grab.indexOf('content') > -1) || (amount_to_grab.indexOf('text') > -1) || (amount_to_grab.indexOf('below') > -1) || (amount_to_grab.indexOf('under') > -1)) {
+					am_content=true;					
+				}
+				if((amount_to_grab.indexOf('full') > -1) || (amount_to_grab.indexOf('all') > -1) || (amount_to_grab.indexOf('both') > -1) || (am_content && am_heading)) {
+					am_full=true;	
+					am_content=false;
+					am_heading=false;
+				}
+			} else {
+				amount_to_grab="content";
+				am_content=true;
+			}
+
+
+            file_to_load_root=file_to_load.substring(0,file_to_load.lastIndexOf("/")+1);
+
+                $(text).ready(function()
+                {
+                    var contained_elements = ''
+                    var headings = $(text).find(tags_to_get);
+					if($(text).find('div[data-pg-type="redirectscript"]').length > 0)
+                    {
+                        var script = $(text).find('script');
+
+                        if(script.html().indexOf("window.location.replace")>=0) // only run this part if a redirect is present (meaning it's system_requirements.htm) - this is to stop infinite loops
+                        {
+
+                            // this is Very messy. This replaces some of the code in System_Requirements.htm to make use of a callback, then executes the edited code.
+
+                            script.html(script.html().replace(/window.location.replace\(urlToCheck\)/g, "callback(urlToCheck)"));
+                            
+                           
+                            script.html(script.html().replace(/window\.location\.replace\(product\+\"_\"/g, "callback(product+\"_\""));
+                            script.html(script.html().replace("get(", "get(\""+file_to_load_root+"\""+"+"));
+                            var newFunction=Function("callback", script.html());
+
+                            newFunction(function(value){
+								IDEVLIBRARY.getSection([file_to_load_root+value, section_to_get, div_id, amount_to_grab]); // check the next page
+                            });
+
+                        }
+                    }
+                    else // otherwise, get the headings and look for the content we're trying to pull
+                    {
+						var $found_element;
+						// if section found by tag's text
+						if(tag_text_to_get !== undefined) {
+								
+							headings.each(function () 
+							{
+								if($(this).text()===tag_text_to_get){ // if the section we want to pull in is found
+									$found_element = $(this);
+								}
+								
+							});
+						}
+						else { // if the section found by tag type and ordinal number
+							if(headings.length>=ordnum_tag_to_get)	{
+								$found_element=$(headings[ordnum_tag_to_get]);
+							}									
+						}
+						if( ($found_element!== undefined) && (am_heading || am_content || am_full) ) {
+							if(am_heading) {
+								// get the heading text, unformatted
+								contained_elements = $found_element.html();								
+							} else {
+								
+								if($found_element.is("h1")){
+									contained_elements = $found_element.nextAll(); // get all of the text on the page
+								}  else {
+									var this_element_ind=tag_hierarchy.indexOf($found_element.prop('tagName').toLowerCase());
+									var find_until=tag_hierarchy.slice(0,this_element_ind + 1).toString();
+									contained_elements = $found_element.nextUntil(find_until); // get all of the text underneath the current tag, until the next current tag, a higher level tag, or end of page
+								}
+								if (am_full) {
+									contained_elements=$found_element.add(contained_elements);
+								}
+							}
+						}
+                        if(contained_elements!='') // if some content was found, let's process it and add it to the html
+                        {
+							if(jQuery.type(contained_elements)==="string") {
+								contained_elements="<span id='"+div_id+"'>"+contained_elements+"</span>";
+								div_to_replace='#'+div_id;
+								$(div_to_replace).replaceWith(contained_elements); // drop this into the div that was set aside for this text
+								
+							} else {
+							div_to_replace='#'+div_id;
+							$(div_to_replace).replaceWith("<div id='"+div_id+"'></div>"); // drop this into the div that was set aside for this text
+                            contained_elements.each(function(){   
+
+
+								$curr_elem=$(this);
+								
+                                $curr_elem.find("a[href*='#Top']").remove(); // remove anything point to #Top e.g. "Return to Top" links
+                                $curr_elem.find("a[href*='#top']").remove(); // remove anything point to #Top e.g. "Return to Top" links
+
+                                var links_in_page=$curr_elem.find('a, img');
+
+                                links_in_page.each(function () 
+                                {
+                                    if($(this).is('a')){
+                                        var url=$(this).attr('href');
+                                    }
+                                    else if($(this).is('img')){
+                                        var url=$(this).attr('src');
+                                    }
+
+                                    if(typeof url !== "undefined")
+                                    {                   
+										//should we use javascript that gets absolute path, using the passed in URL? use prop('href')?								
+                                        if( (url.indexOf("http://")<0) && (url.indexOf("https://")<0) )
+                                        { // if there's no http in the link, add the full path back to the original project
+            //                            url = file_to_load.substring(0,file_to_load.lastIndexOf("/")) + url;
+
+                                            //console.log("no http");
+                                            var url_components = file_to_load.split('/');
+                                            var url_root="";
+
+        //                                    console.log(url_components);
+
+
+                                            if( (url_components[0].indexOf("http://")==0) || (url_components[0].indexOf("https://")==0) )// the source URL already contains HTTP(S). We can just use the source URL to populate the root of the new URL
+                                            {
+                                                for(i=2;i<url_components.length-2;i++) // skip the first two component elements (http and a blank element from //) + skip the last two elements
+                                                {
+                                                    url_root = url_root + url_components[i] + "/";
+                                                }
+
+                                                url=url_components[0]+"//"+url_root+url; // rebuild the URL just adding "//" back
+                                            }
+                                            else // the source URL doesn't contains HTTP(S). We need to add it and the hostname back as well as resolve the ../ for relative pathing.
+                                            {
+                                                var number_of_relative_path = url.split('../').length-1;
+
+                                                if (url.charAt(0)=="#")
+                                                {
+                                                    number_of_relative_path=number_of_relative_path-1; // hack for urls that start with # - this basically ends up with the .htm part of the path being added back into the final url, so the # part works again.
+                                                }
+                                                
+                                                for(i=1;i<url_components.length-number_of_relative_path-1;i++) // skip only the first component element, which is blank
+                                                {
+                                                    url_root = url_root + url_components[i] + "/";
+                                                }
+
+
+												// Construct the URL securely
+												let sanitizedUrl = url;
+												let previousUrl;
+												do {
+													previousUrl = sanitizedUrl;
+													sanitizedUrl = sanitizedUrl.replace(/(\.\.\/)+/g, '');
+												} while (sanitizedUrl !== previousUrl);
+												
+												url = `${url_components[0]}${window.location.protocol}//${window.location.hostname}/${url_root}${sanitizedUrl}`;
+
+
+                                            }
+
+                                        }
+                                    
+                                        if($(this).is('a')){
+                                            $(this).attr('href',url); // remove "../" from relative urls        
+                                        }
+                                        else if($(this).is('img')){
+                                            $(this).attr('src',url); // remove "../" from relative urls        
+                                        }
+
+                        
+
+                                    }
+                                });
+
+
+                                var html=($('<div>').append($curr_elem.clone()).html()); // add cloned elements to a temporary div - this lets us extract the "outer html" tags with the text
+                                
+                                $('#'+div_id).append(html); // drop this into the div that was set aside for this text
+                            });
+							}
+                        }
+
+
+                    }
+                });
+            });
+
+
+
+        },
+		createCustomToc : function(Args) {
+			$(document).ready(function(){
+			var _args = Args;
+			var tag_to_grab;
+			var links_visible;
+			$('#page-toc').empty();
+			if(_args.length>0){
+				tag_to_grab= _args[0].replace(/ /g,'');
+			} else {
+				tag_to_grab="h2";
+			}
+			
+			if(_args.length>1){
+				links_visible = parseInt(_args[1],10);
+			} else {
+				links_visible=-1;
+			}	
+			
+			/*build list of headings to include*/
+			list_of_headings=[];
+			list_of_headings=tag_to_grab.split(",");
+			list_of_headings.sort();
+			tag_to_grab = list_of_headings.toString();
+			var moreShown=false;
+			tagsGrabbing=$("#page-toc").nextAll();
+			/* check if tag exists on page */
+			if (tagsGrabbing.length > 0) {
+					 
+				/* build the opening tags of the structure */
+				var ToC ="<ul>";      
+				/* set up variables used */
+				var newLine, el, title, link, tag;
+				/* set linkCount to zero */
+				var linkCount = 0;
+				
+				if (links_visible < 0){
+					links_visible = tagsGrabbing.length+1;
+				}
+				
+				/* find all h2 and h3 on page. Only count visible headings */
+				tagsGrabbing.each(function() {
+						 
+					
+					/* get the tag */
+					el = $(this);
+					/* determine if it is or has children headings */
+					if (el.is(tag_to_grab)) {
+						/* get the heading title */
+						title = el.text();
+						/* get the heading tag, this is capitalised, i.e. 'H2' or 'H3' */
+						tag = "level"+list_of_headings.indexOf(el.prop("tagName").toLowerCase());
+							  
+						/* updated linkCount, this will be id for link */
+						linkCount += 1;
+						
+						link = "link" + linkCount;
+						/* insert an anchor tag with the name attribute */
+						$(this).prepend('<a name="' + link + '"></a>');
+						
+						var styleAdd="";
+						var classAdd="";
+						if (linkCount>links_visible) {
+							styleAdd="style=\"display: none;\"";
+							classAdd="overflowLinks ";
+						} else {
+							styleAdd="style=\"display: list-item;\"";
+						}
+						
+						
+						newLine="";
+						if(linkCount==(links_visible + 1)) {
+							newLine= "<li id=\"showMoreLink\" class=\"maxLink\"><a  href=\"javascript:void(0);\">Show More</a></li>";
+							moreShown=true;
+						}
+						/* Build the line in the list, setting the li class as the tag name, and using the heading text */
+						newLine =newLine+"<li class=\""+ classAdd + tag +"\" "+styleAdd+" >" +	"<a href='#" + link + "'>" +	title +	"</a>" +"</li>";
+						/* add the list item to the list */
+						
+						ToC += newLine;
+					} else {
+						el.find(tag_to_grab).each(function() {
+							sub_el=$(this);
+							/* get the heading title */
+							title = sub_el.text();
+							/* get the heading tag, this is capitalised, i.e. 'H2' or 'H3' */
+							tag = "level"+list_of_headings.indexOf(sub_el.prop("tagName").toLowerCase());
+								  
+							/* updated linkCount, this will be id for link */
+							linkCount += 1;
+							
+							link = "link" + linkCount;
+							/* insert an anchor tag with the name attribute */
+							$(this).prepend('<a name="' + link + '"></a>');
+							
+							var styleAdd="";
+							var classAdd="";
+							if (linkCount>links_visible) {
+								styleAdd="style=\"display: none;\"";
+								classAdd="overflowLinks ";
+							} else {
+								styleAdd="style=\"display: list-item;\"";
+							}
+							
+							
+							newLine="";
+							if(linkCount==(links_visible + 1)) {
+								newLine= "<li id=\"showMoreLink\" class=\"maxLink\"><a  href=\"javascript:void(0);\">Show More</a></li>";
+								moreShown=true;
+							}
+							/* Build the line in the list, setting the li class as the tag name, and using the heading text */
+							newLine =newLine+"<li class=\""+ classAdd + tag +"\" "+styleAdd+" >" +	"<a href='#" + link + "'>" +	title +	"</a>" +"</li>";
+							/* add the list item to the list */
+							ToC += newLine;
+						});
+						
+					}
+					
+					
+
+				});   
+				 
+				/* Add closing tags to list */   
+				if (moreShown) {
+				ToC +=	"<li id=\"hideMoreLink\" class=\"maxLink\"><a href=\"javascript:void(0);\">Show Less</a></li>";
+				}
+				ToC += "</ul>";
+				/* Insert list in topic, and make visible */
+				$("#page-toc").append(ToC).css("display", "block");
+				
+				
+				if (moreShown) {
+					var showMoreLink=document.getElementById('showMoreLink');
+					var hideMoreLink=document.getElementById('hideMoreLink');
+					$(hideMoreLink).css('display','none');
+					showMoreLink.onclick=function(){
+						$(showMoreLink).css('display','none');
+						$(hideMoreLink).css('display','list-item');
+						$('li.overflowLinks').css('display','list-item');
+						fix_topicinnards_height();
+					};
+					hideMoreLink.onclick=function() {
+						$(hideMoreLink).css('display','none');
+						$(showMoreLink).css('display','list-item');
+						$('li.overflowLinks').css('display','none');
+						fix_topicinnards_height();
+					};
+				}
+			}
+		});}
+
+    };
+
+        
+}());
