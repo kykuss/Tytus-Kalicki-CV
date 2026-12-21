@@ -1,0 +1,77 @@
+
+name: Generate CV PDF
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'cv.md'
+      - 'cv.css'
+      - '.github/workflows/generate-pdf.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pandoc fonts-crosextra-carlito
+          npm install playwright
+          npx playwright install --with-deps chromium
+
+      - name: Generate HTML
+        run: |
+          pandoc cv.md \
+            --standalone \
+            --from=markdown+raw_html \
+            --css=cv.css \
+            -o cv.html
+
+      - name: Generate PDF
+        run: |
+          node --input-type=module <<'EOF'
+          import { chromium } from 'playwright';
+
+          const browser = await chromium.launch({
+            headless: true
+          });
+
+          const page = await browser.newPage();
+          await page.goto(
+            'file://' + process.cwd() + '/cv.html',
+            { waitUntil: 'networkidle' }
+          );
+
+          await page.emulateMedia({ media: 'print' });
+
+          await page.pdf({
+            path: 'cv.pdf',
+            format: 'A4',
+            printBackground: true,
+            preferCSSPageSize: true
+          });
+
+          await browser.close();
+          EOF
+
+      - name: Commit generated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add cv.html cv.pdf
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Update generated CV PDF"
+            git push
+          fi
