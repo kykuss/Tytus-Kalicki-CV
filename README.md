@@ -5,8 +5,9 @@ Contact: [kalickitytus@gmail.com](mailto:kalickitytus@gmail.com) |
 - [CV](cv.pdf)
 - [Portfolio](portfolio.md)
 
-Hi, my name is Tytus.
-For over 11 years I've been turning complicated things into accessible and usable documentation both for developers, as well as end users in IT, MLOps, aviation, pharma and hardware. I'm proficient in designing information architecture, ensuring consistency and content reuse, using the docs-as-code methodology, and making a complex topic feel simple. With AI-assisted writing on the rise, I think good structure, empathetic approach, and careful reviewing matter more than ever.
+Hi, my name is Tytus. I speak English, Polish, Swedish, and Italian.
+
+For over 11 years I've been turning complicated things into accessible and usable documentation both for developers, as well as end users in IT, MLOps, aviation, pharma and hardware. I'm proficient in designing information architecture, ensuring consistency and content reuse, using the docs-as-code methodology, and making a complex topic feel simple. With AI-assisted writing on the rise, I think good structure, empathetic approach, and careful reviewing matter more than ever. My past experiences as a translator/linguistic QA have prepared me well for it.
 
 Technical writing has taught me to look at the whole system from a higher level: how the parts of a product connect and interact. I've worked closely with engineers and customers throughout the entire software development lifecycle, and I'm now building my Python and JavaScript skills, with a particular interest in automation and CI/CD. I'd love to explore roles where documentation, product and engineering meet, e.g. product managers or DevOps.
 
