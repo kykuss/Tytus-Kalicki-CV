@@ -11,4 +11,4 @@ For over 11 years I've been turning complicated things into accessible and usabl
 
 Technical writing has taught me to look at the whole system from a higher level: how the parts of a product connect and interact. I've worked closely with engineers and customers throughout the entire software development lifecycle, and I'm now building my Python and JavaScript skills, with a particular interest in automation and CI/CD. I'd love to explore roles where documentation, product and engineering meet, e.g. product managers or DevOps.
 
-Away from work, I'm an avid gamer and aspiring game developer who enjoys 3D modelling, environment concept art, technical illustration, and narrative design (several tabletop RPG campaigns' worth). I'm also a musician and voice actor with my own recording studio.
+Away from work, I'm an avid gamer and aspiring game developer who enjoys 3D modeling, environment concept art, technical illustration, and narrative design (several tabletop RPG campaigns' worth). I'm also a musician and voice actor with my own recording studio.
