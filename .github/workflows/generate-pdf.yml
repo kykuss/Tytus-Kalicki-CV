@@ -64,16 +64,12 @@ jobs:
           await browser.close();
           EOF
         
-      - name: Update README
-        run: 
-          cp cv.md README.md
-
       - name: Commit generated files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add README.md cv.html cv.pdf
+          git add cv.html cv.pdf
 
           if ! git diff --cached --quiet; then
             git commit -m "Update generated CV PDF"
