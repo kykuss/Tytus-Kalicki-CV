@@ -35,6 +35,8 @@ jobs:
             --standalone \
             --from=markdown+raw_html \
             --css=cv.css \
+            --metadata pagetitle="Tytus Kalicki, Senior Technical Writer CV" \
+            --metadata lang=en \
             -o cv.html
 
       - name: Generate PDF
@@ -59,6 +61,7 @@ jobs:
             format: 'A4',
             printBackground: true,
             preferCSSPageSize: true
+            tagged: true
           });
 
           await browser.close();

@@ -12,11 +12,11 @@ Senior Technical Writer/Knowledge Manager with over 11 years of experience creat
 ### Senior technical writer
 **SolarWinds**, Jan 2024 – Present
 
-- Created and maintained documentation for SolarWinds Observability SaaS, covering areas including alerting, notifications, virtualization, OpenTelemetry (OTel), and user interface and experience.
-- Documented and supported multiple SolarWinds Platform products, including Virtualization Manager, Web Help Desk (WHD), Storage Resource Monitor (SRM), and Dameware Remote Everywhere (DRE), including products developed in a cross-company collaboration with N-able.
-- Owned the release notes process, coordinating content creation, review, and publication across product releases.
+- Created and maintained documentation for SolarWinds Observability SaaS, covering five separate areas including alerting, notifications, virtualization, OpenTelemetry (OTel), and user interface and experience.
+- Documented and supported four SolarWinds Platform products, including Virtualization Manager (VMAN), Web Help Desk (WHD), Storage Resource Monitor (SRM), and Dameware Remote Everywhere (DRE), including products developed in a cross-company collaboration with N-able.
+- Owned the release notes process, coordinating content creation, review, and publication across product releases, cutting the turnaround from a week to just one day thanks to introducing templates, clear deadlines, and minimizing friction for other writers.
 - Contributed to UI/UX writing improvements and accessibility.
-- Drove documentation SEO, identifying opportunities to improve content discoverability, structure, and search performance.
+- Drove documentation SEO, identifying opportunities to improve content discoverability, structure, and search performance, leading to an increase in organic traffic.
 - Contributed to the ongoing redesign and modernization of the documentation site, helping improve information structure, navigation, and overall content usability.
 - Reviewed and maintained knowledge base articles in ServiceNow, following Knowledge-Centered Service (KCS) practices.
 
@@ -45,9 +45,10 @@ Senior Technical Writer/Knowledge Manager with over 11 years of experience creat
 **Sabre**, Feb 2019 – Nov 2020
 
 - Owned internal and customer-facing documentation for the Flight Plan Manager (FPM).
-- Designed, built, and published the product documentation using Markdown, MkDocs, GitHub, and a docs-as-code workflow.
+- Established a docs-as-code documentation workflow using Markdown, MkDocs and GitHub, supporting documentation development and version control.
+- Migrated or restructured 100+ documentation topics into a centralised documentation platform.
 - Implemented feedback metrics on the documentation site and used them to prioritize content updates.
-- Produced technical video tutorials and training materials.
+- Produced three technical video tutorials and training materials.
 - Delivered documentation and style-guide training to cross-functional teams.
 
 ### Technical writer
