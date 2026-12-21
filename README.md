@@ -1,9 +1,8 @@
-# Tytus Kalicki
+# Tytus Kalicki: senior technical writer / knowledge manager / product manager
 
-*Senior Technical Writer / Knowledge Manager* <br>
-[kalickitytus@gmail.com](mailto:kalickitytus@gmail.com) |
-LinkedIn: [linkedin.com/in/kalickit](https://www.linkedin.com/in/kalickit) |
-Phone: +48 790 307 320
+Contact: [kalickitytus@gmail.com](mailto:kalickitytus@gmail.com) |
+[linkedin.com/in/kalickit](https://www.linkedin.com/in/kalickit) |
++48 790 307 320
 
 - [CV](cv.pdf)
 - [Portfolio](portfolio.md)
