@@ -1,6 +1,6 @@
 # Tytus Kalicki
 
-*Senior Technical Writer / Knowledge Manager* <br>
+*Senior Technical Writer and Knowledge Manager* <br><br>
 [kalickitytus@gmail.com](mailto:kalickitytus@gmail.com) /
 [linkedin.com/in/kalickit](https://www.linkedin.com/in/kalickit) /
 +48 790 307 320
