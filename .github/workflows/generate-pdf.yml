@@ -30,7 +30,7 @@ jobs:
           npm install playwright
           npx playwright install --with-deps chromium
 
-      - name: Generate HTML
+      - name: Generate CV HTML
         run: |
           pandoc cv.md \
             --standalone \
@@ -40,9 +40,9 @@ jobs:
             --metadata lang=en \
             -o cv.html
 
-      - name: Generate HTML
+      - name: Generate Portfolio HTML
         run: |
-          pandoc .md \
+          pandoc portfolio.md \
             --standalone \
             --from=markdown+raw_html \
             --css=cv.css \
@@ -50,7 +50,7 @@ jobs:
             --metadata lang=en \
             -o portfolio.html
 
-      - name: Generate PDF
+      - name: Generate CV PDF
         run: |
           node --input-type=module <<'EOF'
           import { chromium } from 'playwright';
@@ -78,7 +78,7 @@ jobs:
           await browser.close();
           EOF
 
-      - name: Generate PDF
+      - name: Generate Portfolio PDF
         run: |
           node --input-type=module <<'EOF'
           import { chromium } from 'playwright';
@@ -89,7 +89,7 @@ jobs:
 
           const page = await browser.newPage();
           await page.goto(
-            'file://' + process.cwd() + '/cv.html',
+            'file://' + process.cwd() + '/portfolio.html',
             { waitUntil: 'networkidle' }
           );
 
