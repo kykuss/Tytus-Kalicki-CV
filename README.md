@@ -2,7 +2,7 @@
 
 Contact: [kalickitytus@gmail.com](mailto:kalickitytus@gmail.com) |
 [linkedin.com/in/kalickit](https://www.linkedin.com/in/kalickit)
-- [CV](cv.pdf)
+- [CV](cv.md)
 - [Portfolio](portfolio.md)
 
 Hi, my name is Tytus. I speak English, Polish, Swedish, and Italian.
