@@ -2,6 +2,7 @@
 
 Contact: [kalickitytus@gmail.com](mailto:kalickitytus@gmail.com) |
 [linkedin.com/in/kalickit](https://www.linkedin.com/in/kalickit)
+
 - [CV](cv.md)
 - [Portfolio](portfolio.md)
 
