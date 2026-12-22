@@ -43,9 +43,9 @@ Senior Technical Writer/Knowledge Manager with over 11 years of experience creat
 ### Senior technical writer
 **Sabre**, Feb 2019 – Nov 2020
 
-- Owned internal and customer-facing documentation for the Flight Plan Manager (FPM).
+- Owned internal and customer-facing documentation for the Flight Plan Manager (FPM), compliant with the Global Aeronautical Distress and Safety System (GADSS).
 - Established a docs-as-code documentation workflow using Markdown, MkDocs and GitHub, supporting documentation development and version control.
-- Migrated or restructured 100+ documentation topics into a centralised documentation platform.
+- Migrated or restructured 100+ documentation topics into a centralized documentation platform.
 - Implemented feedback metrics on the documentation site and used them to prioritize content updates.
 - Produced three technical video tutorials and training materials.
 - Delivered documentation and style-guide training to cross-functional teams.
@@ -59,7 +59,7 @@ Senior Technical Writer/Knowledge Manager with over 11 years of experience creat
 ### Technical writer
 **Ericsson**, Apr 2015 – Jun 2017
 
-- Developed and maintained continuous deployment WCDMA documentation and versioning.
+- Developed and maintained wideband code-division multiple access (WCDMA) documentation.
 - Conducted a three-day training session in Zagreb, Croatia, introducing a team of five writers to DITA.
 
 ### Translator/Linguistic QA
