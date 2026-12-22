@@ -61,6 +61,14 @@ li {
 p { margin: 3pt 0; }
 
 a {
-  color: #1f4e79;
-  text-decoration: none;
+  color: #0563C1;
+  text-decoration: underline;
+}
+
+a:visited {
+    color: #0563C1;
+}
+
+a:hover {
+    color: #003F7D;
 }
