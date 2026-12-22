@@ -1,6 +1,6 @@
 # Tytus Kalicki: Technical Writing/Knowledge Management Portfolio
 
-This document contains some Examples of my published documentation.<br> Most of the output I have previously produced is only intended to be seen and accessed by customers and cannot be shared externally.<br>
+This document contains some examples of my published documentation.<br> Most of the output I have previously produced is only intended to be seen and accessed by customers and cannot be shared externally.<br>
 These links point to live product documentation, which may change or be removed. I've included PDF copies for preservation purposes.
 
 ## SolarWinds
