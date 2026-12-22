@@ -1,6 +1,6 @@
 # Tytus Kalicki: Technical Writing/Knowledge Management Portfolio
 
-This document contains some examples of my writing in a tangible environment.<br> Most of the documentation I have previously produced is only intended to be seen and accessed by customers and cannot be shared externally.<br>
+This document contains some Examples of my published documentation.<br> Most of the output I have previously produced is only intended to be seen and accessed by customers and cannot be shared externally.<br>
 These links point to live product documentation, which may change or be removed. I've included PDF copies for preservation purposes.
 
 ## SolarWinds
@@ -23,6 +23,8 @@ Early-access docs for an alert noise reduction feature. I wrote it based on earl
 - [View and manage Event Intelligence issues](https://documentation.solarwinds.com/en/success_center/observability/content/event-intelligence/view-eip-issues.htm) / [PDF](https://github.com/kykuss/Tytus-Kalicki-CV/blob/main/portfolio-contents/SolarWinds_View-and-manage-Event-Intelligence-issues.pdf)
 
 ## Neptune.ai
+
+Neptune's website and documentation was discontinued in 2026 after the acquisition by OpenAI. The pdfs are an archived copy.
 
 - [Resume a run](https://docs.neptune.ai/resume_run) / [PDF](https://github.com/kykuss/Tytus-Kalicki-CV/blob/main/portfolio-contents/Resume-a-run_neptune-ai.pdf)<br>
 A short procedure with code snippets for ML engineers. I researched it through hands-on experience with the software and determined it'd be a useful page to include.

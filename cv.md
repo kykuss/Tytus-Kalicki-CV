@@ -12,7 +12,7 @@ Senior Technical Writer/Knowledge Manager with over 11 years of experience creat
 **SolarWinds**, Jan 2024 – Present
 
 - Created and maintained documentation for five key areas of SolarWinds Observability SaaS: alerting, notifications, virtualization, OpenTelemetry (OTel), and UI/UX.
-- Documented and supported four SolarWinds Platform products, including Virtualization Manager (VMAN), Web Help Desk (WHD), Storage Resource Monitor (SRM), and Dameware Remote Everywhere (DRE), including products developed in a cross-company collaboration with N-able.
+- Documented and supported four SolarWinds Platform products: Virtualization Manager (VMAN), Web Help Desk (WHD), Storage Resource Monitor (SRM), and Dameware Remote Everywhere (DRE) a product developed in a cross-company collaboration with N-able.
 - Owned the release notes process, coordinating content creation, review, and publication across product releases, cutting the turnaround from a week to just one day thanks to introducing templates, clear deadlines, and minimizing friction for other writers.
 - Contributed to UI/UX writing improvements and accessibility.
 - Drove documentation SEO, identifying opportunities to improve content discoverability, structure, and search performance, leading to an increase in organic traffic.
@@ -66,7 +66,7 @@ Senior Technical Writer/Knowledge Manager with over 11 years of experience creat
 **Argos Translations**, 2011 – 2013
 
 - Responsible for translation, revision, proofreading.
-- Multiple language configurations (English, Italian, Swedish, Spanish, Polish)
+- Multiple language pairs (English, Italian, Swedish, Spanish, Polish)
 
 ## Skills
 
@@ -74,7 +74,7 @@ Senior Technical Writer/Knowledge Manager with over 11 years of experience creat
 Technical documentation, knowledge management, API documentation, information architecture, content strategy, docs-as-code, topic-based authoring, single-sourcing, progressive disclosure, internal documentation, simplifying complex concepts, SEO, content reuse, publishing workflows, process improvement, knowledge base migration, UI/UX writing, style guides, Agile methodologies, content lifecycle management, SME collaboration
 
 ### Tools
-DITA, Oxygen XML, MadCap Flare, Markdown, AsciiDoc, MkDocs, Confluence, Swagger, Postman, Veeva QualityDocs, content management systems (CCMS), GitHub Actions, CI/CD, OpenAPI, Sphinx, LaTeX, Material for MkDocs, Microsoft Office Suite, SharePoint, Salesforce, Jira, ServiceNow, GitHub
+DITA, Oxygen XML, MadCap Flare, Markdown, AsciiDoc, MkDocs, Confluence, Swagger, Postman, Veeva QualityDocs, component content management systems (CCMS), GitHub Actions, CI/CD, OpenAPI, Sphinx, LaTeX, Material for MkDocs, Microsoft Office Suite, SharePoint, Salesforce, Jira, ServiceNow, GitHub
 
 ### Development and coding 
 Visual Studio Code, HTML/CSS, JavaScript, Python, Git, C#
@@ -88,5 +88,5 @@ Camtasia, Snagit, DaVinci Resolve, Reaper, Blender, 3D modeling, Adobe Substance
 ## Education
 
 **Uniwersytet Jagielloński**, Kraków<br>
-Institute of Comparative Studies of Civilisations, Faculty of Philosophy<br>
+Comparative Studies of Civilisations, Faculty of Philosophy<br>
 *Bachelor's degree*

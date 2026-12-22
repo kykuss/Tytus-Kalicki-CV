@@ -34,6 +34,7 @@ jobs:
         run: |
           pandoc cv.md \
             --standalone \
+            --section-divs \
             --from=markdown+raw_html \
             --css=cv.css \
             --metadata pagetitle="Tytus Kalicki, Senior Technical Writer CV" \
