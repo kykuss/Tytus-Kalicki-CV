@@ -44,6 +44,10 @@ h3 + p {
   break-after: avoid; 
 }
 
+section.level3 {
+  break-inside: avoid;
+}
+
 h3 + p em {
   color: #666;
 }

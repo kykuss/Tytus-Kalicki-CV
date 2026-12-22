@@ -24,7 +24,7 @@ Early-access docs for an alert noise reduction feature. I wrote it based on earl
 
 ## Neptune.ai
 
-Neptune's website and documentation was discontinued in 2026 after the acquisition by OpenAI. The pdfs are an archived copy.
+Neptune's website and documentation were discontinued in 2026 after the acquisition by OpenAI. The pdfs are archived copies.
 
 - [Resume a run](https://docs.neptune.ai/resume_run) / [PDF](https://github.com/kykuss/Tytus-Kalicki-CV/blob/main/portfolio-contents/Resume-a-run_neptune-ai.pdf)<br>
 A short procedure with code snippets for ML engineers. I researched it through hands-on experience with the software and determined it'd be a useful page to include.

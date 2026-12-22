@@ -12,7 +12,7 @@ Senior Technical Writer/Knowledge Manager with over 11 years of experience creat
 **SolarWinds**, Jan 2024 – Present
 
 - Created and maintained documentation for five key areas of SolarWinds Observability SaaS: alerting, notifications, virtualization, OpenTelemetry (OTel), and UI/UX.
-- Documented and supported four SolarWinds Platform products: Virtualization Manager (VMAN), Web Help Desk (WHD), Storage Resource Monitor (SRM), and Dameware Remote Everywhere (DRE) a product developed in a cross-company collaboration with N-able.
+- Documented and supported four SolarWinds Platform products: Virtualization Manager (VMAN), Web Help Desk (WHD), Storage Resource Monitor (SRM), and Dameware Remote Everywhere (DRE), a product developed in a cross-company collaboration with N-able.
 - Owned the release notes process, coordinating content creation, review, and publication across product releases, cutting the turnaround from a week to just one day thanks to introducing templates, clear deadlines, and minimizing friction for other writers.
 - Contributed to UI/UX writing improvements and accessibility.
 - Drove documentation SEO, identifying opportunities to improve content discoverability, structure, and search performance, leading to an increase in organic traffic.
