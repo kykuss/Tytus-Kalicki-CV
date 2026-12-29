@@ -71,19 +71,19 @@ Senior Technical Writer/Knowledge Manager with over 11 years of experience creat
 ## Skills
 
 ### Documentation
-Technical documentation, knowledge management, API documentation, information architecture, content strategy, docs-as-code, topic-based authoring, single-sourcing, progressive disclosure, internal documentation, simplifying complex concepts, SEO, content reuse, publishing workflows, process improvement, knowledge base migration, UI/UX writing, style guides, Agile methodologies, content lifecycle management, SME collaboration, AI-assisted writing
+Agile methodologies, AI-assisted writing, API documentation, content lifecycle management, content reuse, content strategy, docs-as-code, information architecture, knowledge base migration, knowledge management, process improvement, progressive disclosure, publishing workflows, simplifying complex concepts, single-sourcing, SEO, SME collaboration, style guides, technical documentation, topic-based authoring, UI/UX writing
 
 ### Tools
-DITA, Oxygen XML, MadCap Flare, Markdown, AsciiDoc, MkDocs, Confluence, Swagger, Postman, Veeva QualityDocs, component content management systems (CCMS), GitHub Actions, CI/CD, OpenAPI, Sphinx, LaTeX, Material for MkDocs, Microsoft Office Suite, SharePoint, Salesforce, Jira, ServiceNow, GitHub, GitBook, FrameMaker, docker, Learning Management Systems (LMS), LM Studio, Claude Code
+AsciiDoc, CI/CD, Claude Code, component content management systems (CCMS), Confluence, DITA, Docker, FrameMaker, GitBook, GitHub, GitHub Actions, Jira, LaTeX, Learning Management Systems (LMS), LM Studio, MadCap Flare, Markdown, Material for MkDocs, MkDocs, Microsoft Office Suite, OpenAPI, Oxygen XML, Postman, Salesforce, ServiceNow, SharePoint, Sphinx, Swagger, Veeva QualityDocs
 
 ### Development and coding 
-Visual Studio Code, HTML/CSS, JavaScript, Python, Git, C#
+C#, Git, HTML/CSS, JavaScript, Python, Visual Studio Code
 
 ### Languages
-Polish (native), English (C2), Swedish (B2), Italian (B2), Spanish (B1), German (B1)
+English (C2), German (B1), Italian (B2), Polish (native), Spanish (B1), Swedish (B2)
 
-### Additional
-Camtasia, Snagit, DaVinci Resolve, Reaper, Blender 3D, Adobe suite: Illustrator, InDesign, Photoshop, Plasticity, draw.io, technical visualization, AutoCAD, FreeCAD, Maya, photogrammetry and Gaussian splatting, 3D printing, GDScript, Unity, Unreal Engine, vector graphics
+### Creative and multimedia
+3D printing, Adobe Suite: Illustrator, InDesign, Photoshop, AutoCAD, Blender 3D, Camtasia, DaVinci Resolve, draw.io, FreeCAD, GDScript, Maya, photogrammetry and Gaussian splatting, Plasticity, Reaper, Snagit, technical visualization, Unity, Unreal Engine, vector graphics
 
 ## Education
 
