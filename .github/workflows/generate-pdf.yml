@@ -37,8 +37,7 @@ jobs:
             --section-divs \
             --from=markdown+raw_html \
             --css=cv.css \
-            --metadata pagetitle="Tytus Kalicki, Senior Technical Writer CV" \
-            --metadata lang=en \
+            --metadata-file=metadata.yml \
             -o cv.html
 
       - name: Generate Portfolio HTML
