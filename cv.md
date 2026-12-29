@@ -71,10 +71,10 @@ Senior Technical Writer/Knowledge Manager with over 11 years of experience creat
 ## Skills
 
 ### Documentation
-Technical documentation, knowledge management, API documentation, information architecture, content strategy, docs-as-code, topic-based authoring, single-sourcing, progressive disclosure, internal documentation, simplifying complex concepts, SEO, content reuse, publishing workflows, process improvement, knowledge base migration, UI/UX writing, style guides, Agile methodologies, content lifecycle management, SME collaboration
+Technical documentation, knowledge management, API documentation, information architecture, content strategy, docs-as-code, topic-based authoring, single-sourcing, progressive disclosure, internal documentation, simplifying complex concepts, SEO, content reuse, publishing workflows, process improvement, knowledge base migration, UI/UX writing, style guides, Agile methodologies, content lifecycle management, SME collaboration, AI-assisted writing
 
 ### Tools
-DITA, Oxygen XML, MadCap Flare, Markdown, AsciiDoc, MkDocs, Confluence, Swagger, Postman, Veeva QualityDocs, component content management systems (CCMS), GitHub Actions, CI/CD, OpenAPI, Sphinx, LaTeX, Material for MkDocs, Microsoft Office Suite, SharePoint, Salesforce, Jira, ServiceNow, GitHub, GitBook, FrameMaker
+DITA, Oxygen XML, MadCap Flare, Markdown, AsciiDoc, MkDocs, Confluence, Swagger, Postman, Veeva QualityDocs, component content management systems (CCMS), GitHub Actions, CI/CD, OpenAPI, Sphinx, LaTeX, Material for MkDocs, Microsoft Office Suite, SharePoint, Salesforce, Jira, ServiceNow, GitHub, GitBook, FrameMaker, docker, Learning Management Systems (LMS), LM Studio, Claude Code
 
 ### Development and coding 
 Visual Studio Code, HTML/CSS, JavaScript, Python, Git, C#
@@ -83,7 +83,7 @@ Visual Studio Code, HTML/CSS, JavaScript, Python, Git, C#
 Polish (native), English (C2), Swedish (B2), Italian (B2), Spanish (B1), German (B1)
 
 ### Additional
-Camtasia, Snagit, DaVinci Resolve, Reaper, Blender, 3D modeling, Adobe suite: Illustrator, InDesign, Photoshop, Plasticity, draw.io, technical visualization, AutoCAD, Maya, photogrammetry and Gaussian splatting, 3D printing, GDScript, Unity, Unreal Engine, vector graphics
+Camtasia, Snagit, DaVinci Resolve, Reaper, Blender 3D, Adobe suite: Illustrator, InDesign, Photoshop, Plasticity, draw.io, technical visualization, AutoCAD, FreeCAD, Maya, photogrammetry and Gaussian splatting, 3D printing, GDScript, Unity, Unreal Engine, vector graphics
 
 ## Education
 
