@@ -3,8 +3,6 @@ name: Generate CV PDF
 
 on:
   push:
-    branches:
-      - main
     paths:
       - 'cv.md'
       - 'cv.css'
