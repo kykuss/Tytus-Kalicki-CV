@@ -65,8 +65,7 @@ Senior Technical Writer/Knowledge Manager with over 11 years of experience creat
 ### Translator/Linguistic QA
 **Argos Translations**, 2011 – 2013
 
-- Responsible for translation, revision, proofreading.
-- Multiple language pairs (English, Italian, Swedish, Spanish, Polish)
+- Translated, revised, and proofread content in English, Italian, Swedish, Spanish, and Polish.
 
 ## Skills
 
@@ -83,7 +82,7 @@ C#, Git, HTML/CSS, JavaScript, Python, Visual Studio Code
 English (C2), German (B1), Italian (B2), Polish (native), Spanish (B1), Swedish (B2)
 
 ### Creative and multimedia
-3D printing, Adobe Suite: Illustrator, InDesign, Photoshop, AutoCAD, Blender 3D, Camtasia, DaVinci Resolve, draw.io, FreeCAD, GDScript, Maya, photogrammetry and Gaussian splatting, Plasticity, Reaper, Snagit, technical visualization, Unity, Unreal Engine, vector graphics
+3D printing, Adobe Suite (Illustrator, InDesign, Photoshop), AutoCAD, Blender 3D, Camtasia, DaVinci Resolve, draw.io, FreeCAD, GDScript, Maya, photogrammetry and Gaussian splatting, Plasticity, Reaper, Snagit, technical visualization, Unity, Unreal Engine, vector graphics
 
 ## Education
 
